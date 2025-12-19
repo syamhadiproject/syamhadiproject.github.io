@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sekolah Unggul - PPDB & Karier</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand text-primary" href="#">SEKOLAH<span class="text-dark">UNGGUL</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+            <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+            <li class="nav-item"><a class="nav-link" href="#guru">Guru</a></li>
+            <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-primary rounded-pill px-4" href="https://forms.gle/XXXX" target="_blank">PPDB Online</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section">
+      <div class="container text-center">
+        <h1 class="display-3 fw-bold mb-4">Membangun Masa Depan Berkarakter</h1>
+        <p class="lead mb-5">Pendaftaran Siswa Baru & Lowongan Kerja Guru/Staf Tahun 2024 Telah Dibuka.</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="https://forms.gle/STUDENT_FORM" target="_blank" class="btn btn-primary btn-lg rounded-pill px-5">Daftar Siswa</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <img src="../Website-Sekolah/img/BgSekolah.jpg" class="img-fluid rounded-4 shadow" alt="Sekolah" />
+          </div>
+          <div class="col-lg-6 ps-lg-5">
+            <h2 class="fw-bold mb-4">Kenapa Memilih Kami?</h2>
+            <p>Kami berfokus pada pengembangan potensi akademik dan karakter siswa melalui kurikulum yang adaptif dengan perkembangan zaman.</p>
+            <ul class="list-unstyled mt-3">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Fasilitas Modern & Lab Lengkap</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Tenaga Pengajar Sertifikasi Internasional</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Program Beasiswa Prestasi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Program Unggulan</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 p-4 border-0 shadow-sm text-center">
+              <div class="display-4 text-primary mb-3"><i class="bi bi-laptop"></i></div>
+              <h4 class="fw-bold">Kelas Digital</h4>
+              <p class="text-muted small">Pembelajaran modern menggunakan tablet dan sistem cloud computing.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4 border-0 shadow-sm text-center">
+              <div class="display-4 text-primary mb-3"><i class="bi bi-translate"></i></div>
+              <h4 class="fw-bold">Bilingual</h4>
+              <p class="text-muted small">Mempersiapkan siswa fasih berbahasa Inggris dalam lingkungan akademik.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 p-4 border-0 shadow-sm text-center">
+              <div class="display-4 text-primary mb-3"><i class="bi bi-palette"></i></div>
+              <h4 class="fw-bold">Art & Sports</h4>
+              <p class="text-muted small">Wadah khusus untuk mengembangkan bakat non-akademik siswa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guru" class="section-padding">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Tenaga Pendidik</h2>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru1.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Drs. Haryadi Septian, M.Pd</h5>
+                <p class="text-primary small">Kepala Sekolah</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="./img/Guru2.jpg"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru2.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Drs. Mulyadi, M.Pd, S.T</h5>
+                <p class="text-primary small">Wakil Kepala Sekolah</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru3.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Dra. Yuliani Wulan, M.Pd, S.T</h5>
+                <p class="text-primary small">Sekretaris Sekolah</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru4.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Dra. Hariyati, M.Pd</h5>
+                <p class="text-primary small">Guru Matematika</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru5.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Dra. Hariyati, M.Pd</h5>
+                <p class="text-primary small">Guru IPA</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru6.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Dra. Hariyati, M.Pd</h5>
+                <p class="text-primary small">Guru Seni Budaya</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru7.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Dra. Hariyati, M.Pd</h5>
+                <p class="text-primary small">Guru Bahasa Inggris</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div
+              class="teacher-card"
+              data-bs-toggle="modal"
+              data-bs-target="#teacherModal"
+              data-name="Dra. Hariyati, M.Pd"
+              data-role="Kepala Sekolah"
+              data-desc="Lulusan S2 Manajemen Pendidikan dengan pengalaman 20 tahun."
+              data-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            >
+              <div class="teacher-img">
+                <img src="./img/Guru8.jpg" />
+                <div class="teacher-social"><i class="bi bi-zoom-in text-white fs-4"></i></div>
+              </div>
+              <div class="teacher-info text-center mt-3">
+                <h5 class="fw-bold mb-1">Dra. Hariyati, M.Pd</h5>
+                <p class="text-primary small">Guru PJOK</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section-padding">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Galeri Sekolah</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3" /></div>
+          </div>
+          <div class="col-md-4">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3" /></div>
+          </div>
+          <div class="col-md-4">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimoni" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Suara Alumni</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card p-4 border-0 shadow-sm testimonial-card">
+              <p class="fst-italic text-muted">"Kurikulum di sini benar-benar mempersiapkan saya untuk dunia kerja dan kuliah."</p>
+              <div class="d-flex align-items-center mt-3">
+                <img src="https://i.pravatar.cc/150?u=10" class="rounded-circle me-3" width="50" />
+                <div>
+                  <h6 class="mb-0 fw-bold">Andi Pratama</h6>
+                  <small>Alumni 2021</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card p-4 border-0 shadow-sm testimonial-card">
+              <p class="fst-italic text-muted">"Fasilitas lab komputer sangat memadai untuk belajar pemrograman dasar."</p>
+              <div class="d-flex align-items-center mt-3">
+                <img src="https://i.pravatar.cc/150?u=11" class="rounded-circle me-3" width="50" />
+                <div>
+                  <h6 class="mb-0 fw-bold">Maya Sari</h6>
+                  <small>Alumni 2022</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card p-4 border-0 shadow-sm testimonial-card">
+              <p class="fst-italic text-muted">"Guru-gurunya sangat humble dan komunikatif saat membimbing siswa."</p>
+              <div class="d-flex align-items-center mt-3">
+                <img src="https://i.pravatar.cc/150?u=12" class="rounded-circle me-3" width="50" />
+                <div>
+                  <h6 class="mb-0 fw-bold">Budi Santoso</h6>
+                  <small>Alumni 2020</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section-padding">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <h2 class="fw-bold mb-4">Hubungi Kami</h2>
+            <form id="contactForm">
+              <div class="mb-3"><input type="text" class="form-control" placeholder="Nama Lengkap" required /></div>
+              <div class="mb-3"><input type="email" class="form-control" placeholder="Email Aktif" required /></div>
+              <div class="mb-3"><textarea class="form-control" rows="4" placeholder="Pesan Anda" required></textarea></div>
+              <button type="submit" class="btn btn-primary w-100 py-2">Kirim Pesan</button>
+            </form>
+          </div>
+          <div class="col-lg-6">
+            <h2 class="fw-bold mb-4">Lokasi</h2>
+            <p><i class="bi bi-geo-alt text-primary me-2"></i> Jl. Pendidikan No. 123, Jakarta, Indonesia</p>
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.24131590742!2d106.744577810795!3d-6.229746467657925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e090000001%3A0x2368532488a09f87!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1690000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <h5 class="fw-bold text-primary mb-4">SEKOLAH UNGGUL</h5>
+            <p class="text-secondary small">Menjadi pusat keunggulan pendidikan yang inovatif dan berdaya saing global.</p>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-bold mb-4">Menu</h5>
+            <ul class="list-unstyled small footer-links">
+              <li><a href="#about" class="text-secondary text-decoration-none">Tentang</a></li>
+              <li><a href="#program" class="text-secondary text-decoration-none">Program</a></li>
+              <li><a href="#guru" class="text-secondary text-decoration-none">Guru</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-bold mb-4">Jam Kerja</h5>
+            <ul class="list-unstyled small text-secondary">
+              <li>Senin - Jumat: 07.30 - 15.30</li>
+              <li>Sabtu: 08.00 - 12.00</li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 text-lg-end text-center">
+            <h5 class="fw-bold mb-4">Ikuti Kami</h5>
+            <div class="d-flex justify-content-lg-end justify-content-center gap-2">
+              <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4 border-secondary" />
+        <p class="text-center text-secondary small mb-0">&copy; 2024 Sekolah Unggul. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="toast-container position-fixed bottom-0 start-0 p-3">
+      <div id="liveToast" class="toast fade hide" role="alert">
+        <div class="toast-header bg-primary text-white">
+          <strong class="me-auto">Berhasil</strong>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+        </div>
+        <div class="toast-body">Pesan Anda telah terkirim!</div>
+      </div>
+    </div>
+
+    <a href="https://wa.me/628123456789?text=Halo%20Admin" class="whatsapp-float" target="_blank"> <i class="bi bi-whatsapp"></i> <span>Tanya Admin</span> </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../Website-Sekolah/js/script.js"></script>
+  </body>
+</html>

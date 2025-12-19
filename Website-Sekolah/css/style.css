@@ -1,0 +1,170 @@
+body {
+  font-family: "Inter", sans-serif;
+  color: #333;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(153, 147, 147, 0.6), rgba(0, 0, 0, 0.6)), url("../img/Hero1.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+/* WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #25d366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+.whatsapp-float:hover {
+  transform: scale(1.05);
+  color: white;
+  background: #128c7e;
+}
+
+/* Galeri Hover */
+.gallery-item {
+  overflow: hidden;
+}
+.gallery-item img {
+  transition: 0.5s;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  transition: 0.3s;
+  border-radius: 15px;
+}
+.testimonial-card:hover {
+  background: #0d6efd;
+  color: white !important;
+}
+.testimonial-card:hover p,
+.testimonial-card:hover small {
+  color: #f8f9fa !important;
+}
+
+/* Footer Links */
+.footer-links li a:hover {
+  color: #0d6efd !important;
+  padding-left: 5px;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float span {
+    display: none;
+  }
+  .whatsapp-float {
+    padding: 15px;
+    border-radius: 50%;
+  }
+}
+
+/* Teacher Card */
+.teacher-card {
+  cursor: pointer;
+  transition: 0.3s;
+  padding: 10px;
+  border-radius: 15px;
+}
+.teacher-img {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 1/1;
+}
+.teacher-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+.teacher-social {
+  position: absolute;
+  bottom: -50px;
+  left: 0;
+  right: 0;
+  background: rgba(13, 110, 253, 0.8);
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+  transition: 0.4s;
+}
+.teacher-card:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.teacher-card:hover .teacher-social {
+  bottom: 0;
+}
+.teacher-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Testimonial Card */
+.testimonial-card:hover {
+  background: #0d6efd;
+  color: white !important;
+  transition: 0.3s;
+}
+
+/* Floating WA */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #25d366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.whatsapp-float:hover {
+  background: #128c7e;
+  color: white;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float span {
+    display: none;
+  }
+  .whatsapp-float {
+    padding: 15px;
+    border-radius: 50%;
+  }
+}

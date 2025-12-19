@@ -1,0 +1,220 @@
+/* --- KONFIGURASI WARNA & FONT --- */
+:root {
+  /* Color Harmony: Fresh Aura (Pink - Purple - Blue Soft) */
+  --gradient-bg: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  --gradient-primary: linear-gradient(135deg, #c471ed 0%, #f64f59 100%); /* Gradasi Tombol */
+  --gradient-text: linear-gradient(to right, #c471ed, #f64f59);
+  --glass-bg: rgba(255, 255, 255, 0.85); /* Efek Kaca */
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --dark-text: #2c3e50;
+  --shadow-soft: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--gradient-bg);
+  color: var(--dark-text);
+  padding-top: 70px;
+}
+
+#collection {
+  padding-top: 2rem;
+}
+
+.font-heading {
+  font-family: "Playfair Display", serif;
+}
+
+/* --- TEKS GRADASI --- */
+.text-gradient {
+  background: var(--gradient-text);
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+/* --- NAVBAR GLASSMORPHISM --- */
+.navbar {
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(10px); /* Efek Blur di belakang navbar */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: #2c3e50;
+}
+.navbar-brand span {
+  font-size: 1.5rem;
+  color: rgba(51, 19, 67, 0.723);
+}
+
+/* --- TOMBOL MODERN --- */
+.btn-gradient {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(246, 79, 89, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(246, 79, 89, 0.6);
+  color: white;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+  height: 90vh;
+  position: relative;
+  /* Overlay Gradient Ungu Muda Transparan di atas Gambar */
+  background-image: url("../img/hero1.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 0 50px 50px; /* Lengkungan modern di bawah */
+  margin-bottom: 3rem;
+}
+
+/* --- PRODUCT CARDS (GLASS EFFECT) --- */
+.product-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(4px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(196, 113, 237, 0.3); /* Glow ungu saat hover */
+}
+
+.product-card img {
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+/* --- MODAL & FORM --- */
+.modal-content {
+  border-radius: 20px;
+  border: none;
+  box-shadow: var(--shadow-soft);
+}
+
+.modal-header {
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+  border-bottom: 1px solid #eee;
+  border-radius: 20px 20px 0 0;
+}
+
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #eee;
+  background-color: #f9f9f9;
+}
+
+.form-control:focus {
+  background-color: #fff;
+  border-color: #c471ed; /* Warna Ungu */
+  box-shadow: 0 0 0 0.25rem rgba(196, 113, 237, 0.25);
+}
+
+/* --- MAP & CONTACT --- */
+.map-container {
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+  border: 5px solid white;
+}
+
+.icon-box {
+  background: var(--gradient-primary);
+  color: white;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(246, 79, 89, 0.3);
+}
+
+footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%); /* Deep Blue Gradient */
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  margin-top: 3rem;
+  text-align: center;
+  border-radius: 30px 30px 0 0;
+}
+
+/* =========================================
+   RESPONSIVE MOBILE & TABLET (Media Queries)
+   ========================================= */
+
+@media (max-width: 991px) {
+  /* 1. Perbaikan Navigasi di HP */
+  .navbar-collapse {
+    background: rgba(255, 255, 255, 0.95); /* Latar belakang lebih pekat agar menu terbaca */
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-item {
+    margin-bottom: 10px; /* Beri jarak antar menu */
+  }
+
+  .btn-outline-dark {
+    width: 100%; /* Tombol keranjang jadi lebar penuh */
+    text-align: left;
+  }
+}
+
+@media (max-width: 768px) {
+  /* 2. Hero Section (Banner Utama) */
+  .hero-section {
+    height: auto; /* Jangan dipaksa 90vh, biarkan memanjang sesuai konten */
+    min-height: 600px; /* Minimal tinggi */
+    border-radius: 0 0 30px 30px; /* Lengkungan dikurangi biar tidak aneh */
+    padding-top: 100px; /* Jarak dari atas supaya tidak tertutup navbar */
+    padding-bottom: 50px;
+    background-position: center top; /* Fokus gambar ke bagian atas */
+  }
+
+  .hero-section h1 {
+    font-size: 2.5rem; /* Perkecil ukuran font judul */
+  }
+
+  .hero-section p.lead {
+    font-size: 1rem;
+    padding: 0 15px; /* Tambah padding agar teks tidak mepet layar */
+  }
+
+  /* 3. Penyesuaian Judul Section */
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  /* 4. Kartu Produk */
+  .product-card {
+    max-width: 350px; /* Batasi lebar kartu agar tidak terlalu lebar di HP */
+    margin: 0 auto; /* Tengah-kan kartu */
+  }
+
+  /* 5. Bagian Kontak & Peta */
+  .map-container iframe {
+    height: 250px; /* Peta jangan terlalu tinggi di HP */
+  }
+
+  .icon-box {
+    width: 35px;
+    height: 35px; /* Perkecil ikon kontak */
+    font-size: 0.9rem;
+  }
+
+  /* 6. Footer */
+}

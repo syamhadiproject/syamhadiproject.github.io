@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Essence | Toko Parfum</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Aura <span>Essence.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#collection">Koleksi</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+            <li class="nav-item ms-lg-3">
+              <button class="btn btn-outline-dark position-relative" data-bs-toggle="modal" data-bs-target="#cartModal">
+                <i class="bi bi-cart-fill"></i> Keranjang
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count"> 0 </span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center text-left text-white">
+      <div class="container">
+        <div class="row justify-content-left">
+          <div class="col-md-8">
+            <h1 class="display-3 fw-bold mb-3 font-heading">Temukan Wangi Khasmu</h1>
+            <p class="lead mb-4">Koleksi parfum premium dengan aroma yang tahan lama dan memikat hati.</p>
+            <a href="#collection" class="btn btn-gradient btn-lg rounded-pill px-5">Lihat Koleksi</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="collection" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 font-heading">Koleksi Terlaris</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="img/Produk1.jpg" class="card-img-top" alt="Parfum A" />
+              <div class="card-body text-center">
+                <h5 class="card-title font-heading">Rose Elegance</h5>
+                <p class="card-text text-gold fw-bold fs-5">Rp 125.000</p>
+                <button class="btn btn-gradient w-100" onclick="addToCart('Rose Elegance', 250000)"><i class="bi bi-plus-lg"></i> Keranjang</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="img/Produk2.jpg" class="card-img-top" alt="Parfum B" />
+              <div class="card-body text-center">
+                <h5 class="card-title font-heading">Ocean Breeze</h5>
+                <p class="card-text text-gold fw-bold fs-5">Rp 175.000</p>
+                <button class="btn btn-gradient w-100" onclick="addToCart('Ocean Breeze', 275000)"><i class="bi bi-plus-lg"></i> Keranjang</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="img/Produk3.jpg" class="card-img-top" alt="Parfum C" />
+              <div class="card-body text-center">
+                <h5 class="card-title font-heading">Mystic Wood</h5>
+                <p class="card-text text-gold fw-bold fs-5">Rp 125.000</p>
+                <button class="btn btn-gradient w-100" onclick="addToCart('Mystic Wood', 300000)"><i class="bi bi-plus-lg"></i> Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="img/Produk4.jpg" class="card-img-top" alt="Parfum A" />
+              <div class="card-body text-center">
+                <h5 class="card-title font-heading">Rose Elegance</h5>
+                <p class="card-text text-gold fw-bold fs-5">Rp 200.000</p>
+                <button class="btn btn-gradient w-100" onclick="addToCart('Rose Elegance', 250000)"><i class="bi bi-plus-lg"></i> Keranjang</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="img/Produk5.jpg" class="card-img-top" alt="Parfum B" />
+              <div class="card-body text-center">
+                <h5 class="card-title font-heading">Ocean Breeze</h5>
+                <p class="card-text text-gold fw-bold fs-5">Rp 175.000</p>
+                <button class="btn btn-gradient w-100" onclick="addToCart('Ocean Breeze', 275000)"><i class="bi bi-plus-lg"></i> Keranjang</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="img/Produk6.jpg" class="card-img-top" alt="Parfum C" />
+              <div class="card-body text-center">
+                <h5 class="card-title font-heading">Mystic Wood</h5>
+                <p class="card-text text-gold fw-bold fs-5">Rp 200.000</p>
+                <button class="btn btn-gradient w-100" onclick="addToCart('Mystic Wood', 300000)"><i class="bi bi-plus-lg"></i> Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+      <div class="container text-center">
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <h2 class="mb-4 font-heading">Tentang Aura Essence</h2>
+            <p class="text-muted">Kami meracik setiap tetes parfum dengan bahan-bahan alami terbaik untuk menciptakan aroma yang tidak hanya wangi, tetapi juga bercerita. Temukan kepribadian Anda dalam setiap botolnya.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="text-center mb-5 font-heading">Kunjungi Kami</h2>
+
+        <div class="row g-5 align-items-center">
+          <div class="col-md-6">
+            <h4 class="mb-3 font-heading">Hubungi Aura Essence</h4>
+            <p class="text-muted mb-4">Punya pertanyaan seputar varian parfum atau ingin konsultasi aroma yang cocok? Kirimkan pesan kepada kami.</p>
+
+            <div class="d-flex align-items-center mb-3">
+              <div class="bg-dark text-white rounded-circle p-2 me-3 d-flex justify-content-center align-items-center" style="width: 40px; height: 40px">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">Alamat</h6>
+                <small class="text-muted">Jl. Raya Bandung. Kp. Kaum. Kec. Karangtengah. Kab. Cianjur</small>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-4">
+              <div class="bg-dark text-white rounded-circle p-2 me-3 d-flex justify-content-center align-items-center" style="width: 40px; height: 40px">
+                <i class="bi bi-whatsapp"></i>
+              </div>
+              <div>
+                <h6 class="mb-0 fw-bold">WhatsApp</h6>
+                <small class="text-muted">+62 8777-7588-8775</small>
+              </div>
+            </div>
+
+            <form onsubmit="kirimPesan(event)">
+              <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Nama Anda" required />
+              </div>
+              <div class="mb-3">
+                <textarea class="form-control" rows="3" placeholder="Pesan Anda..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-gradient px-4">Kirim Pesan</button>
+            </form>
+          </div>
+
+          <div class="col-md-6">
+            <div class="map-container shadow-sm rounded overflow-hidden">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d661.0318553698148!2d107.16597386841876!3d-6.804431223204023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sen!2sid!4v1764676926827!5m2!1sen!2sid"
+                width="100%"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="cartModalLabel">Keranjang Belanja</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div id="cart-items" class="mb-3">
+              <p class="text-center text-muted">Keranjang masih kosong.</p>
+            </div>
+            <div class="d-flex justify-content-between fw-bold border-top pt-3">
+              <span>Total:</span>
+              <span id="total-price" class="text-gold">Rp 0</span>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+            <button type="button" class="btn btn-success w-100" onclick="checkoutWhatsApp()"><i class="bi bi-whatsapp"></i> Checkout via WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="bg-dark text-white py-4 text-center">
+      <div class="container">
+        <p class="mb-0">&copy; 2025 Aura Essence. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
